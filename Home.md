@@ -1,1 +1,3 @@
-Welcome to the 3h-dict wiki!
+# API Reference
+
+- [LanguageSwitch](LanguageSwitch)
