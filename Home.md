@@ -1,3 +1,4 @@
 # API Reference
 
-- [LanguageSwitch](LanguageSwitch)
+- [dict](dict)
+- [Localizer](Localizer)

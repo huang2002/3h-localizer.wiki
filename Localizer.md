@@ -1,33 +1,23 @@
-# LanguageSwitch
+# Localizer
 
 ```ts
 /**
- * Type of dictionaries.
+ * Type of options for {@link Localizer}.
  */
-type Dict = Record<string | symbol, string>;
-
-/**
- * Type of dictionary names.
- */
-type DictName = string | symbol;
-
-/**
- * Type of options for {@link LanguageSwitch}.
- */
-interface LanguageSwitchOptions<DictType extends Dict = Dict, DictNameType extends DictName = DictName> {
+interface LocalizerOptions<DictType extends Dict = Dict, DictNameType extends DictName = DictName> {
     dicts: Record<DictNameType, DictType>;
     defaultLanguage: DictNameType;
 }
 
 /**
- * Class of language switch managers.
+ * Class of localizers.
  */
-class LanguageSwitch<DictType extends Dict = Dict, DictNameType extends DictName = DictName> {
+class Localizer<DictType extends Dict = Dict, DictNameType extends DictName = DictName> {
 
     /**
-     * Constructor of {@link LanguageSwitch}.
+     * Constructor of {@link Localizer}.
      */
-    constructor(options: LanguageSwitchOptions<DictType, DictNameType>);
+    constructor(options: LocalizerOptions<DictType, DictNameType>);
 
     /**
      * The ref that stores current language.
@@ -61,9 +51,9 @@ class LanguageSwitch<DictType extends Dict = Dict, DictNameType extends DictName
      *
      * @example
      * ```js
-     * languageSwitch.dicts = {
+     * localizers.dicts = {
      *     'en-US': {
-     *         HELLO: 'hello!',
+     *         HELLO: 'Hello!',
      *     },
      *     'zh-CN': {
      *         HELLO: '你好！',
