@@ -51,7 +51,7 @@ class Localizer<DictType extends Dict = Dict, DictNameType extends DictName = Di
      *
      * @example
      * ```js
-     * localizers.dicts = {
+     * localizer.dicts = {
      *     'en-US': {
      *         HELLO: 'Hello!',
      *     },
