@@ -3,10 +3,14 @@
 ```ts
 /**
  * Type of options for {@link Localizer}.
+ * (One of `defaultLanguage` and `language`
+ * must be provided; if both are present,
+ * `language` takes precedence.)
  */
 interface LocalizerOptions<DictType extends Dict = Dict, DictNameType extends DictName = DictName> {
     dicts: Record<DictNameType, DictType>;
-    defaultLanguage: DictNameType;
+    defaultLanguage?: DictNameType;
+    language?: Ref<DictNameType>;
 }
 
 /**
